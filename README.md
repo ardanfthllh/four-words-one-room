@@ -10,9 +10,9 @@ The task: write one line — at most 140 characters, in English — that you act
 
 ## The entry
 
-> The whole room went quiet when the new boss walked in. 'Oh good, the intern's here — wait, you're my boss?'
+> On my first day, the whole room went quiet when the new boss walked in. 'Oh good, the intern's here — wait, you're my boss?'
 
-107 characters. One sentence of context — the room going quiet as the new boss walks in — then the line as it was said: a bright "Oh good" that greets the boss as the new intern, cut off by the "wait" of the speaker realising, mid-sentence, who they are actually talking to. No names, no company, nothing identifying; the room, the silence, and the regret are all inside the line itself. It sounds spoken, not written: small talk, a dash, a correction, and a question that is really a plea.
+124 characters. One sentence of context — it is the speaker's first day, so the mistake lands with no goodwill banked yet, as the room goes quiet and the new boss walks in — then the line as it was said: a bright "Oh good" that greets the boss as the new intern, cut off by the "wait" of the speaker realising, mid-sentence, who they are actually talking to. No names, no company, nothing identifying; the room, the silence, and the regret are all inside the line itself. It sounds spoken, not written: small talk, a dash, a correction, and a question that is really a plea.
 
 ## How it works
 
